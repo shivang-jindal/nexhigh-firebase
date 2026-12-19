@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Sign in · CollectFlow</title>
+  <meta name="description" content="Sign in to CollectFlow with your Google account.">
+  <meta name="theme-color" content="#0a0c12" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f5f6fa" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%2322d3ee%22%2F%3E%3Cg%20transform%3D%22translate(4%204)%22%3E%3Cg%20stroke%3D%22%23101216%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%226%22%20cy%3D%226%22%20r%3D%222.7%22%20%2F%3E%3Ccircle%20cx%3D%2217.5%22%20cy%3D%229.5%22%20r%3D%222.7%22%20%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%2217.5%22%20r%3D%222.7%22%20%2F%3E%3Cpath%20d%3D%22M8.4%206.9l6.4%201.8M6.8%208.4l.7%206.5M15.1%2011.6l-4.6%204%22%20%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+  <script>try{var t=localStorage.getItem('nex-theme')||'light';document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"></div>
+
+  <div class="page">
+    <header class="masthead">
+      <span class="brand">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.7" /><circle cx="17.5" cy="9.5" r="2.7" /><circle cx="8" cy="17.5" r="2.7" /><path d="M8.4 6.9l6.4 1.8M6.8 8.4l.7 6.5M15.1 11.6l-4.6 4" /></g></svg></span>
+        <span class="brand-name">CollectFlow</span>
+      </span>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle light/dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M19.1 4.9l-1.6 1.6M6.5 17.5l-1.6 1.6"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg>
+        </button>
+        <a class="repo-link" href="https://github.com/shivang-jindal/CollectFlow" target="_blank" rel="noopener noreferrer" aria-label="CollectFlow source on GitHub (opens in a new tab)">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.73.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.77 1.04.77 2.1 0 1.52-.01 2.74-.01 3.11 0 .3.2.66.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+        <span>GitHub</span>
+        <svg class="arrow" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>
+      </a>
+    </header>
+
+    <nav class="site-tabs" aria-label="Product sections">
+      <a href="#overview" class="active">Overview</a>
+      <a href="#features">Features</a>
+      <a href="#demo">Live demo</a>
+      <a href="#documentation">Documentation</a>
+      <a href="#status">Status</a>
+      <a href="#terms">Terms</a>
+    </nav>
+
+    <span id="overview-anchor"></span>
+
+    <main class="stage" id="overview">
+      <section class="identity" aria-labelledby="product-name">
+        <p class="kicker">Payments workflow</p>
+        <h1 class="wordmark" id="product-name">CollectFlow</h1>
+        <p class="purpose">Invoice and payment collection workflow for small businesses.</p>
+<div class="hero-art" aria-hidden="true">
+  <svg viewBox="0 0 800 260" preserveAspectRatio="xMidYMid slice">
+    <defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="rgba(255,255,255,.06)"/></pattern></defs>
+    <rect width="800" height="260" fill="url(#grid)"/>
+    <circle cx="640" cy="70" r="120" fill="var(--accent)" opacity=".12"/>
+    <circle cx="120" cy="220" r="90" fill="var(--accent)" opacity=".08"/>
+    <g transform="translate(330 30) scale(8)" fill="none" stroke="var(--accent)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.7" /><circle cx="17.5" cy="9.5" r="2.7" /><circle cx="8" cy="17.5" r="2.7" /><path d="M8.4 6.9l6.4 1.8M6.8 8.4l.7 6.5M15.1 11.6l-4.6 4" /></g>
+  </svg>
+</div>
+
+        <p class="site-line">collectflow-nex.web.app</p>
+      </section>
+
+      <section class="panel" aria-labelledby="signin-title">
+        <div class="panel-head">
+          <p class="panel-eyebrow"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4.5" y="10" width="15" height="10" rx="2.5"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10"/></svg><span>Secure sign-in</span></p>
+          <h2 id="signin-title">Sign in</h2>
+          <p class="panel-sub">Use your Google account to continue to CollectFlow.</p>
+        </div>
+
+        <div id="signed-out">
+          <button id="google-signin" class="google" type="button">
+            <svg viewBox="0 0 18 18" width="18" height="18" aria-hidden="true" focusable="false"><path fill="#4285F4" d="M17.64 9.2c0-.64-.06-1.25-.16-1.84H9v3.48h4.84a4.14 4.14 0 0 1-1.8 2.72v2.26h2.92c1.7-1.57 2.68-3.88 2.68-6.62Z"/><path fill="#34A853" d="M9 18c2.43 0 4.47-.8 5.96-2.18l-2.92-2.26c-.8.54-1.84.86-3.04.86-2.34 0-4.32-1.58-5.03-3.71H.96v2.33A9 9 0 0 0 9 18Z"/><path fill="#FBBC05" d="M3.97 10.71A5.4 5.4 0 0 1 3.69 9c0-.59.1-1.17.28-1.71V4.96H.96A9 9 0 0 0 0 9c0 1.45.35 2.83.96 4.04l3.01-2.33Z"/><path fill="#EA4335" d="M9 3.58c1.32 0 2.5.45 3.44 1.35l2.58-2.58C13.47.9 11.43 0 9 0A9 9 0 0 0 .96 4.96l3.01 2.33C4.68 5.16 6.66 3.58 9 3.58Z"/></svg>
+            <span>Continue with Google</span>
+          </button>
+          <p class="assist">Opens a secure Google window. Your password never touches this site.</p>
+        </div>
+
+        <div id="signed-in" class="account" hidden>
+          <span class="avatar" id="avatar" aria-hidden="true"></span>
+          <div class="account-meta">
+            <p class="account-name" id="account-name"></p>
+            <p class="account-email" id="account-email"></p>
+          </div>
+          <button id="signout" class="ghost" type="button">Sign out</button>
+        </div>
+
+        <div id="message" class="message" role="status" aria-live="polite" tabindex="-1" hidden></div>
+
+        <noscript>
+          <p class="message" data-kind="error">Sign-in needs JavaScript. Enable it for this page and reload.</p>
+        </noscript>
+
+        <footer class="panel-foot">
+          <span>Google sign-in</span>
+          <span>No password stored</span>
+        </footer>
+      </section>
+    </main>
+
+    <section class="site-section" id="features" aria-labelledby="features-title">
+      <h2 id="features-title">What CollectFlow does</h2>
+      <p class="lede">Invoice and payment collection workflow for small businesses.</p>
+      <ul class="feature-grid"><li><strong>Invoices with payment allocation</strong></li><li><strong>Customer account statements (PDF-ready, CSV export)</strong></li><li><strong>Reminder automation when configured</strong></li><li><strong>Aging buckets and follow-up queue</strong></li></ul>
+    </section>
+
+    <section class="site-section" id="demo" aria-labelledby="demo-title">
+      <h2 id="demo-title">Live demo</h2>
+      <p class="lede">A working miniature of CollectFlow with sample data — search it, sort it. Sign in with Google to unlock it.</p>
+      <div class="locked-wrap">
+        <div class="locked-body">
+          <p class="demo-note">Sample data · not real records</p>
+          <div class="demo-stats" id="demo-stats"></div>
+          <div class="demo-tools">
+            <input id="demo-search" type="search" placeholder="Filter sample rows..." aria-label="Filter sample rows">
+            <span class="hint">Click a column header to sort</span>
+          </div>
+          <div style="overflow:auto">
+            <table class="demo-table" aria-label="Sample data table">
+              <thead><tr><th>Invoice</th><th>Customer</th><th>Amount</th><th>Status</th></tr></thead>
+              <tbody id="demo-rows"></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="gate-overlay">
+          <div class="gate-card">
+            <h3>Sign in to open the demo</h3>
+            <p>The interactive demo and full documentation unlock after Google sign-in — no password is stored by this site.</p>
+            <button id="gate-signin" class="google" type="button"><span>Sign in with Google</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="site-section" id="documentation" aria-labelledby="docs-title">
+      <h2 id="docs-title">Documentation</h2>
+      <p class="lede">Run CollectFlow locally in under a minute. Full details live in the repository README.</p>
+      <div class="locked-wrap">
+        <div class="locked-body">
+          <div class="doc-block"><code>git clone https://github.com/shivang-jindal/CollectFlow.git
+cd CollectFlow
+npm install
+npm run dev</code></div>
+          <p class="terms-text">The client is a React + Vite app; the server is Node/Express. Production builds use <strong>npm run build</strong>. Authentication is Google sign-in via Firebase (project nexhub-github); authorized domains for this site must be enabled in the Firebase console. Data protection is covered in the Terms section below.</p>
+        </div>
+        <div class="gate-overlay">
+          <div class="gate-card">
+            <h3>Sign in to read the docs</h3>
+            <p>Documentation unlocks after Google sign-in.</p>
+            <button id="gate-signin-docs" class="google" type="button"><span>Sign in with Google</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="site-section" id="status" aria-labelledby="status-title">
+      <h2 id="status-title">Status</h2>
+      <p class="lede">Live links to every part of CollectFlow. If a link fails, the service is down.</p>
+      <div class="status-grid">
+        <div class="status-chip"><span>This login site</span><strong>Online</strong></div>
+        <div class="status-chip"><span>Application</span><a href="https://collectflow-nex.web.app" target="_blank" rel="noopener">Open CollectFlow</a></div>
+        <div class="status-chip"><span>Source code</span><a href="https://github.com/shivang-jindal/CollectFlow" target="_blank" rel="noopener">GitHub repository</a></div>
+        <div class="status-chip"><span>Sign-in</span><strong>Google (Firebase)</strong></div>
+      </div>
+    </section>
+
+    <section class="site-section" id="terms" aria-labelledby="terms-title">
+      <h2 id="terms-title">Terms &amp; privacy</h2>
+      <div class="terms-text">
+        <p><strong>Provided by NexHigh.</strong> CollectFlow is operated by NexHigh ("we"). By using this site and signing in, you agree to these terms.</p>
+        <p><strong>Accounts.</strong> Sign-in uses Google through Firebase Authentication. We store only the identifiers needed to operate your account (profile name, email and session tokens). No password is ever stored by us. Sign-in records (account ID, name, email, time) and inquiries you send are stored in our Firebase database.</p>
+        <p><strong>Acceptable use.</strong> Do not misuse the service, attempt to access other users' data, or interfere with availability. We may suspend accounts that violate these terms.</p>
+        <p><strong>Availability.</strong> The service is provided "as is" without warranty. Sample/demo data shown on this site is illustrative and not real records.</p>
+        <p><strong>Changes.</strong> We may update these terms; continued use after an update means you accept the new version.</p>
+        <p><strong>Contact.</strong> Reach NexHigh via the GitHub repository linked above.</p>
+        <p><strong>Copyright.</strong> © 2026 NexHigh. All rights reserved.</p>
+      </div>
+      <form id="inquiry-form" class="inquiry-form" aria-labelledby="inquiry-title" novalidate>
+        <h3 id="inquiry-title">Send an inquiry</h3>
+        <p class="inquiry-sub">Questions or feedback? Send a message and we will reply by email.</p>
+        <div class="inquiry-field">
+          <label for="inquiry-name">Name <span class="inquiry-optional">(optional)</span></label>
+          <input id="inquiry-name" name="name" type="text" autocomplete="name" maxlength="120">
+        </div>
+        <div class="inquiry-field">
+          <label for="inquiry-email">Email <span class="inquiry-optional">(required)</span></label>
+          <input id="inquiry-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="inquiry-email-error">
+          <p class="inquiry-error" id="inquiry-email-error" hidden></p>
+        </div>
+        <div class="inquiry-field">
+          <label for="inquiry-message">Message <span class="inquiry-optional">(required)</span></label>
+          <textarea id="inquiry-message" name="message" rows="5" maxlength="4000" required aria-describedby="inquiry-message-error inquiry-message-count"></textarea>
+          <p class="inquiry-count" id="inquiry-message-count">0 / 4000</p>
+          <p class="inquiry-error" id="inquiry-message-error" hidden></p>
+        </div>
+        <div class="inquiry-actions">
+          <button id="inquiry-submit" class="inquiry-submit" type="submit">Send inquiry</button>
+          <p id="inquiry-status" class="inquiry-status" role="status" aria-live="polite" hidden></p>
+        </div>
+      </form>
+    </section>
+    <script>window.DEMO_DATA = {"cols": ["Invoice", "Customer", "Amount", "Status"], "rows": [["INV-1042", "Sunrise Textiles", "$48,500", "Overdue"], ["INV-1043", "BluePeak Retail", "$12,240", "Sent"], ["INV-1044", "Harbor Foods", "$7,860", "Paid"], ["INV-1045", "Nova Components", "$31,050", "Overdue"], ["INV-1046", "Meadow Farms", "$4,120", "Draft"], ["INV-1047", "City Grocers", "$18,300", "Part paid"]], "numeric": 2, "stat2": "Total invoiced"};</script>
+
+    <section class="install" aria-labelledby="install-title">
+      <div class="install-head">
+        <h2 id="install-title">Run CollectFlow locally</h2>
+        <a class="app-link" href="https://collectflow-nex.web.app">Open the app<svg class="arrow" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></a>
+      </div>
+      <p class="install-sub">Clone the repository, install dependencies, then start the dev server.</p>
+      <ol class="install-steps">
+        <li><code>git clone https://github.com/shivang-jindal/CollectFlow.git</code></li>
+        <li><code>cd CollectFlow</code></li>
+        <li><code>npm install</code></li>
+        <li><code>npm run dev</code></li>
+      </ol>
+    </section>
+
+    <footer class="colophon">
+      <span>© 2026 NexHigh. All rights reserved.</span>
+      <span>Firebase Hosting</span>
+    </footer>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

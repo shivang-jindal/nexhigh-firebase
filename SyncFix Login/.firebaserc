@@ -1,0 +1,11 @@
+{
+  "targets": {
+    "nexhub-github": {
+      "hosting": {
+        "syncfix-login-nexhigh": [
+          "syncfix-login-nexhigh"
+        ]
+      }
+    }
+  }
+}

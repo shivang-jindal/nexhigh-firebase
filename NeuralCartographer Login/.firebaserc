@@ -1,0 +1,11 @@
+{
+  "targets": {
+    "nexhub-github": {
+      "hosting": {
+        "neuralcartographer-login-app": [
+          "neuralcartographer-login-app"
+        ]
+      }
+    }
+  }
+}

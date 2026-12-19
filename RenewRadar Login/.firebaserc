@@ -1,0 +1,11 @@
+{
+  "targets": {
+    "nexhub-github": {
+      "hosting": {
+        "renewradar-login-nexhigh": [
+          "renewradar-login-nexhigh"
+        ]
+      }
+    }
+  }
+}

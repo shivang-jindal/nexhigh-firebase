@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "target": "quantumnexus-login-nexhigh",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

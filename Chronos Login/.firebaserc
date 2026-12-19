@@ -1,0 +1,11 @@
+{
+  "targets": {
+    "nexhub-github": {
+      "hosting": {
+        "chronos-login-nexhigh": [
+          "chronos-login-nexhigh"
+        ]
+      }
+    }
+  }
+}

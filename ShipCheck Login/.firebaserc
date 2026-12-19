@@ -1,0 +1,11 @@
+{
+  "targets": {
+    "nexhub-github": {
+      "hosting": {
+        "shipcheck-login-nexhigh": [
+          "shipcheck-login-nexhigh"
+        ]
+      }
+    }
+  }
+}

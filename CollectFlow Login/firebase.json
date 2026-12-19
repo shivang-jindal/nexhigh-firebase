@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "target": "collectflow-login-nexhigh",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

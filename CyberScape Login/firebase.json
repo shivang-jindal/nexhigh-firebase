@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "target": "cyberscape-login-nexhigh",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

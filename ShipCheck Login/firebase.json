@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "target": "shipcheck-login-nexhigh",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

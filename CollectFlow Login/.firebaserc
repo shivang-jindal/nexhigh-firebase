@@ -1,0 +1,11 @@
+{
+  "targets": {
+    "nexhub-github": {
+      "hosting": {
+        "collectflow-login-nexhigh": [
+          "collectflow-login-nexhigh"
+        ]
+      }
+    }
+  }
+}

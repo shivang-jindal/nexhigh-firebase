@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "target": "nexhighlinux",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

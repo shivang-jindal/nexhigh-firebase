@@ -1,0 +1,11 @@
+{
+  "targets": {
+    "nexhub-github": {
+      "hosting": {
+        "sitesentinel-login-nexhigh": [
+          "sitesentinel-login-nexhigh"
+        ]
+      }
+    }
+  }
+}

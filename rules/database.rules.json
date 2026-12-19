@@ -1,0 +1,35 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "projects": {
+      "$project": {
+        "signins": {
+          "$uid": {
+            ".read": "auth != null && auth.uid == $uid",
+            "$entry": {
+              ".write": "auth != null && auth.uid == $uid && newData.exists()"
+            }
+          }
+        },
+        "inquiries": {
+          ".read": "auth != null",
+          "$entry": {
+            ".write": "!data.exists() && newData.exists() && newData.child('message').isString() && newData.child('message').val().length > 0 && newData.child('message').val().length <= 4000"
+          }
+        },
+        "surveys": {
+          ".read": true,
+          "$survey": {
+            "responses": {
+              "$uid": {
+                ".read": "auth != null && auth.uid == $uid",
+                ".write": "auth != null && auth.uid == $uid"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

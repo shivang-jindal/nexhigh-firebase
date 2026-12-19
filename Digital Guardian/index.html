@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Sign in · Digital Guardian</title>
+  <meta name="description" content="Sign in to Digital Guardian with your Google account.">
+  <meta name="theme-color" content="#0a0c12" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f5f6fa" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%2334d399%22%2F%3E%3Cg%20transform%3D%22translate(4%204)%22%20fill%3D%22none%22%20stroke%3D%22%230a0c12%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%202.9%2019.5%205.7v5.6c0%204.7-3.1%208-7.5%209.8-4.4-1.8-7.5-5.1-7.5-9.8V5.7L12%202.9Z%22%2F%3E%3Cpath%20d%3D%22m8.8%2011.8%202.2%202.2%204.4-4.4%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+  <script>try{var t=localStorage.getItem('nex-theme')||'light';document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"></div>
+
+  <div class="page">
+    <header class="masthead">
+      <span class="brand">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.9 19.5 5.7v5.6c0 4.7-3.1 8-7.5 9.8-4.4-1.8-7.5-5.1-7.5-9.8V5.7L12 2.9Z"/><path d="m8.8 11.8 2.2 2.2 4.4-4.4"/></svg></span>
+        <span class="brand-name">Digital Guardian</span>
+      </span>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle light/dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M19.1 4.9l-1.6 1.6M6.5 17.5l-1.6 1.6"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg>
+        </button>
+        <a class="repo-link" href="https://github.com/shivang-jindal/Digital-Guardian" target="_blank" rel="noopener noreferrer" aria-label="Digital Guardian source on GitHub (opens in a new tab)">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.73.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.77 1.04.77 2.1 0 1.52-.01 2.74-.01 3.11 0 .3.2.66.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+        <span>GitHub</span>
+        <svg class="arrow" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>
+      </a>
+    </header>
+
+    <nav class="site-tabs" aria-label="Product sections">
+      <a href="#overview" class="active">Overview</a>
+      <a href="#features">Features</a>
+      <a href="#demo">Live demo</a>
+      <a href="#documentation">Documentation</a>
+      <a href="#status">Status</a>
+      <a href="#terms">Terms</a>
+    </nav>
+
+    <main class="stage" id="overview">
+      <section class="identity" aria-labelledby="product-name">
+        <p class="kicker">Digital safety</p>
+        <h1 class="wordmark wordmark--long" id="product-name">Digital <span class="wordmark-accent">Guardian</span></h1>
+        <p class="purpose">A safer way to navigate the digital world.</p>
+<div class="hero-art" aria-hidden="true">
+  <svg viewBox="0 0 800 260" preserveAspectRatio="xMidYMid slice">
+    <defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="var(--line)"/></pattern></defs>
+    <rect width="800" height="260" fill="url(#grid)"/>
+    <circle cx="640" cy="70" r="120" fill="var(--accent)" opacity=".12"/>
+    <circle cx="120" cy="220" r="90" fill="var(--accent)" opacity=".08"/>
+    <g transform="translate(330 30) scale(8)" fill="none" stroke="var(--accent)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.9 19.5 5.7v5.6c0 4.7-3.1 8-7.5 9.8-4.4-1.8-7.5-5.1-7.5-9.8V5.7L12 2.9Z"/><path d="m8.8 11.8 2.2 2.2 4.4-4.4"/></g>
+  </svg>
+</div>
+
+        <p class="site-line">digitalguardian-nexhigh.web.app</p>
+      </section>
+
+      <section class="panel" aria-labelledby="signin-title">
+        <div class="panel-head">
+          <p class="panel-eyebrow"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4.5" y="10" width="15" height="10" rx="2.5"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10"/></svg><span>Secure sign-in</span></p>
+          <h2 id="signin-title">Sign in</h2>
+          <p class="panel-sub">Use your Google account to continue to Digital Guardian.</p>
+        </div>
+
+        <div id="signed-out">
+          <button id="google-signin" class="google" type="button">
+            <svg viewBox="0 0 18 18" width="18" height="18" aria-hidden="true" focusable="false"><path fill="#4285F4" d="M17.64 9.2c0-.64-.06-1.25-.16-1.84H9v3.48h4.84a4.14 4.14 0 0 1-1.8 2.72v2.26h2.92c1.7-1.57 2.68-3.88 2.68-6.62Z"/><path fill="#34A853" d="M9 18c2.43 0 4.47-.8 5.96-2.18l-2.92-2.26c-.8.54-1.84.86-3.04.86-2.34 0-4.32-1.58-5.03-3.71H.96v2.33A9 9 0 0 0 9 18Z"/><path fill="#FBBC05" d="M3.97 10.71A5.4 5.4 0 0 1 3.69 9c0-.59.1-1.17.28-1.71V4.96H.96A9 9 0 0 0 0 9c0 1.45.35 2.83.96 4.04l3.01-2.33Z"/><path fill="#EA4335" d="M9 3.58c1.32 0 2.5.45 3.44 1.35l2.58-2.58C13.47.9 11.43 0 9 0A9 9 0 0 0 .96 4.96l3.01 2.33C4.68 5.16 6.66 3.58 9 3.58Z"/></svg>
+            <span>Continue with Google</span>
+          </button>
+          <p class="assist">Opens a secure Google window. Your password never touches this site.</p>
+        </div>
+
+        <div id="signed-in" class="account" hidden>
+          <span class="avatar" id="avatar" aria-hidden="true"></span>
+          <div class="account-meta">
+            <p class="account-name" id="account-name"></p>
+            <p class="account-email" id="account-email"></p>
+          </div>
+          <button id="signout" class="ghost" type="button">Sign out</button>
+        </div>
+
+        <div id="message" class="message" role="status" aria-live="polite" tabindex="-1" hidden></div>
+
+        <noscript>
+          <p class="message" data-kind="error">Sign-in needs JavaScript. Enable it for this page and reload.</p>
+        </noscript>
+
+        <footer class="panel-foot">
+          <span>Google sign-in</span>
+          <span>No password stored</span>
+        </footer>
+      </section>
+    </main>
+
+    <section class="site-section" id="features" aria-labelledby="features-title">
+      <h2 id="features-title">What Digital Guardian does</h2>
+      <p class="lede">Four safety tools in one desktop app, and every analysis stays on your machine.</p>
+      <ul class="feature-grid">
+        <li><strong>Detect</strong><span>Checks links and messages for phishing and scam indicators.</span></li>
+        <li><strong>Verify</strong><span>Investigates a claim against real published sources - and never invents citations.</span></li>
+        <li><strong>Protect</strong><span>Summarises a privacy policy and tracks a security checklist.</span></li>
+        <li><strong>Moderate</strong><span>Reviews messages that may be harmful, for a human decision.</span></li>
+        <li><strong>Local-first</strong><span>External services are opt-in per analysis; nothing is uploaded by default.</span></li>
+        <li><strong>Unlock your way</strong><span>Google sign-in or an offline passphrase - no account or network needed for the latter.</span></li>
+      </ul>
+    </section>
+
+    <section class="site-section" id="demo" aria-labelledby="demo-title">
+      <h2 id="demo-title">Live demo</h2>
+      <p class="lede">Pick a sample message and run the check to see how findings are reported. Sign in with Google to unlock it.</p>
+      <div class="locked-wrap">
+        <div class="locked-body">
+          <p class="demo-note">Sample data · not a real scan</p>
+          <div class="demo-tools">
+            <label class="hint" for="demo-sample">Sample message</label>
+            <select id="demo-sample">
+              <option value="0">Prize claim link</option>
+              <option value="1">Delivery fee text</option>
+              <option value="2">Bank verification email</option>
+            </select>
+            <button id="demo-scan" class="mini-btn" type="button">Run sample check</button>
+          </div>
+          <div class="scan-result" id="demo-scan-result" aria-live="polite">
+            <p class="scan-empty">Choose a sample message and run the check to see how findings are reported.</p>
+          </div>
+        </div>
+        <div class="gate-overlay">
+          <div class="gate-card">
+            <h3>Sign in to open the demo</h3>
+            <p>The interactive demo and full documentation unlock after Google sign-in - no password is stored by this site.</p>
+            <button class="google" data-gate-signin type="button"><span>Sign in with Google</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="site-section" id="documentation" aria-labelledby="docs-title">
+      <h2 id="docs-title">Documentation</h2>
+      <p class="lede">Build Digital Guardian from the repository. Installers for Windows, macOS and Linux are published with releases.</p>
+      <div class="locked-wrap">
+        <div class="locked-body">
+          <div class="doc-block"><code>git clone https://github.com/shivang-jindal/Digital-Guardian.git
+cd Digital-Guardian
+npm install
+npm run dev        # Electron + Vite together
+npm test           # test suite
+npm run typecheck
+npm run build</code></div>
+          <p class="terms-text">Packaging and CI notes live in the repository's <strong>docs/BUILD.md</strong> and <strong>docs/CI.md</strong>. The app unlocks with Google sign-in or an offline passphrase; neither uploads your analyses.</p>
+        </div>
+        <div class="gate-overlay">
+          <div class="gate-card">
+            <h3>Sign in to read the docs</h3>
+            <p>Documentation unlocks after Google sign-in.</p>
+            <button class="google" data-gate-signin type="button"><span>Sign in with Google</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="site-section" id="status" aria-labelledby="status-title">
+      <h2 id="status-title">Status</h2>
+      <p class="lede">Live links for Digital Guardian. If a link fails, that service is down.</p>
+      <div class="status-grid">
+        <div class="status-chip"><span>This login site</span><a href="https://digitalguardian-nexhigh.web.app" target="_blank" rel="noopener">digitalguardian-nexhigh.web.app</a></div>
+        <div class="status-chip"><span>Source code</span><a href="https://github.com/shivang-jindal/Digital-Guardian" target="_blank" rel="noopener">GitHub repository</a></div>
+        <div class="status-chip"><span>Sign-in</span><strong>Google (Firebase)</strong></div>
+        <div class="status-chip"><span>Runs on</span><strong>Windows, macOS, Linux</strong></div>
+      </div>
+    </section>
+
+    <section class="site-section" id="terms" aria-labelledby="terms-title">
+      <h2 id="terms-title">Terms &amp; privacy</h2>
+      <div class="terms-text">
+        <p><strong>Provided by NexHigh.</strong> Digital Guardian is operated by NexHigh ("we"). By using this site and signing in, you agree to these terms.</p>
+        <p><strong>Accounts.</strong> Sign-in uses Google through Firebase Authentication. We store only the identifiers needed to operate your account (profile name, email and session tokens). No password is ever stored by us. Sign-in records (account ID, name, email, time) and inquiries you send are stored in our Firebase database.</p>
+        <p><strong>Your data.</strong> Analyses and reports stay on your machine. This login site stores nothing beyond the Firebase session in your browser.</p>
+        <p><strong>Not a verdict.</strong> Results are reasons to think, not guarantees that a link is safe or a claim true. The app reports what its checks found.</p>
+        <p><strong>Acceptable use.</strong> Do not misuse the service, attempt to access other users' data, or interfere with availability.</p>
+        <p><strong>Availability.</strong> The service is provided "as is" without warranty. Sample/demo data shown on this site is illustrative, not a real scan.</p>
+        <p><strong>Changes.</strong> We may update these terms; continued use after an update means you accept the new version.</p>
+        <p><strong>Contact.</strong> Reach NexHigh through the GitHub repository linked above.</p>
+        <p><strong>Copyright.</strong> © 2026 NexHigh. All rights reserved.</p>
+      </div>
+      <form id="inquiry-form" class="inquiry-form" aria-labelledby="inquiry-title" novalidate>
+        <h3 id="inquiry-title">Send an inquiry</h3>
+        <p class="inquiry-sub">Questions or feedback? Send a message and we will reply by email.</p>
+        <div class="inquiry-field">
+          <label for="inquiry-name">Name <span class="inquiry-optional">(optional)</span></label>
+          <input id="inquiry-name" name="name" type="text" autocomplete="name" maxlength="120">
+        </div>
+        <div class="inquiry-field">
+          <label for="inquiry-email">Email <span class="inquiry-optional">(required)</span></label>
+          <input id="inquiry-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="inquiry-email-error">
+          <p class="inquiry-error" id="inquiry-email-error" hidden></p>
+        </div>
+        <div class="inquiry-field">
+          <label for="inquiry-message">Message <span class="inquiry-optional">(required)</span></label>
+          <textarea id="inquiry-message" name="message" rows="5" maxlength="4000" required aria-describedby="inquiry-message-error inquiry-message-count"></textarea>
+          <p class="inquiry-count" id="inquiry-message-count">0 / 4000</p>
+          <p class="inquiry-error" id="inquiry-message-error" hidden></p>
+        </div>
+        <div class="inquiry-actions">
+          <button id="inquiry-submit" class="inquiry-submit" type="submit">Send inquiry</button>
+          <p id="inquiry-status" class="inquiry-status" role="status" aria-live="polite" hidden></p>
+        </div>
+      </form>
+    </section>
+
+    <section class="install" aria-labelledby="install-title">
+      <div class="install-head">
+        <h2 id="install-title">Run Digital Guardian locally</h2>
+        <a class="app-link" href="https://github.com/shivang-jindal/Digital-Guardian" target="_blank" rel="noopener">View the repository<svg class="arrow" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></a>
+      </div>
+      <p class="install-sub">Clone the repository, install dependencies, then start Electron and Vite together.</p>
+      <ol class="install-steps">
+        <li><code>git clone https://github.com/shivang-jindal/Digital-Guardian.git</code></li>
+        <li><code>cd Digital-Guardian</code></li>
+        <li><code>npm install</code></li>
+        <li><code>npm run dev</code></li>
+      </ol>
+    </section>
+
+    <footer class="colophon">
+      <span>© 2026 NexHigh. All rights reserved.</span>
+      <span>Firebase Hosting</span>
+    </footer>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "targets": {
+    "nexhigh-linux": {
+      "hosting": {
+        "nexhighlinux": [
+          "nexhigh-linux"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "targets": {
+    "nexhub-github": {
+      "hosting": {
+        "cyberscape-login-nexhigh": [
+          "cyberscape-login-nexhigh"
+        ]
+      }
+    }
+  }
+}

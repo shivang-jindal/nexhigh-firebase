@@ -1,0 +1,11 @@
+{
+  "targets": {
+    "nexhub-github": {
+      "hosting": {
+        "quantumnexus-login-nexhigh": [
+          "quantumnexus-login-nexhigh"
+        ]
+      }
+    }
+  }
+}

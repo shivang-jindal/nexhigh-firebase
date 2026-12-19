@@ -1,0 +1,56 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    // One profile document per account. The sign-in sites upsert this on auth.
+    match /users/{uid} {
+      allow read, write: if signedIn() && request.auth.uid == uid;
+    }
+
+    // Per-project data. Every product writes under its own project name so the
+    // databases stay shared but the data never mixes.
+    match /projects/{project} {
+
+      // Sign-in records: append-only, owned by the signed-in account.
+      match /signins/{entry} {
+        allow create: if signedIn()
+          && request.resource.data.uid == request.auth.uid
+          && request.resource.data.project == project
+          && request.resource.data.keys().hasAll(['uid', 'project', 'createdAt']);
+        allow read: if signedIn() && resource.data.uid == request.auth.uid;
+        allow update, delete: if false;
+      }
+
+      // Inquiry / contact form: anyone may submit a bounded message; only the
+      // signed-in owner of the submitted email can read it back.
+      match /inquiries/{entry} {
+        allow create: if request.resource.data.keys().hasAll(['message', 'createdAt', 'project'])
+          && request.resource.data.project == project
+          && request.resource.data.message is string
+          && request.resource.data.message.size() > 0
+          && request.resource.data.message.size() <= 4000;
+        allow read: if signedIn() && request.auth.token.email == resource.data.email;
+        allow update, delete: if false;
+      }
+
+      // Future surveys: questions are public; one signed-in response per user.
+      match /surveys/{survey} {
+        allow read: if true;
+        match /responses/{uid} {
+          allow create, update: if signedIn() && request.auth.uid == uid;
+          allow read: if signedIn() && request.auth.uid == uid;
+          allow delete: if false;
+        }
+      }
+    }
+
+    // Everything else stays closed.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

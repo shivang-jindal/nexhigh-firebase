@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "target": "syncfix-login-nexhigh",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

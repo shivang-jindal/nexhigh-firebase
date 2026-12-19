@@ -1,0 +1,11 @@
+{
+  "targets": {
+    "nexhub-github": {
+      "hosting": {
+        "biosphere-login-nexhigh": [
+          "biosphere-login-nexhigh"
+        ]
+      }
+    }
+  }
+}
